@@ -6,6 +6,11 @@ A desk lamp with six 10 cm stars lit by RGBW LEDs, on a 3D-printed base. It is c
 
 Unofficial fan project, not affiliated with Rockstar Games or Take-Two Interactive.
 
+## Links
+
+- 3D files: [Printables](https://www.printables.com/model/1972156-gta-wanted-level-lamp-six-stars-lightbox-rgbw-wi-f) · [MakerWorld](https://makerworld.com/en/models/3891524-gta-wanted-level-six-stars-lightbox-rgbw-wi-fi)
+- Videos: [GTA mode](https://youtu.be/X62STEwX-4w) · [Effects](https://youtu.be/SY1hEA3wz2U) · [Wi-Fi control](https://youtu.be/lAeOrWdRYRU)
+
 ## Features
 
 - GTA mode: light 0 to 6 stars, white or red, steady or blinking.
@@ -23,9 +28,10 @@ Unofficial fan project, not affiliated with Rockstar Games or Take-Two Interacti
 | EC11 rotary encoder with push switch, 15 mm D shaft | 1 |
 | Tactile push button 6 × 6 × 5 mm, through-hole | 2 |
 | 28 AWG silicone wire | about 6 m |
+| Self-adhesive feet Ø 10 mm | 8 |
 | 5 V USB charger, 2 A or more | 1 |
 
-The 3D files are published on Printables and MakerWorld.
+The 3D files are on Printables and MakerWorld (see [Links](#links)).
 
 ## Documentation
 
